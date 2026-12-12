@@ -12,7 +12,7 @@ My personal site: a main page and a Hightower Castle case study. It is plain HTM
 
 From this folder:
 
-    python3 -m http.server 8000
+    python3 -m http.server 8000 --bind 127.0.0.1
 
 Then open http://localhost:8000. Opening the files directly will not load the icons, because their paths start at the site root.
 
@@ -27,7 +27,7 @@ Edit `card-main.html`, `card-hightower.html` or `card.css`, then run:
 
     npm run cards
 
-This rewrites both cards in `assets/`, plus the PNG icons made from `assets/favicon.svg`.
+This rewrites both cards in `assets/`, plus `favicon.ico` and the PNG icons made from `assets/favicon.svg`.
 
 To change the link preview titles, descriptions or site address, edit `build-head.js`, then run:
 

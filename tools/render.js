@@ -39,5 +39,29 @@ const icons = [
     console.log('assets/' + png);
     await page.close();
   }
+  // favicon.ico, for tools that ask for it by name: the same mark at 16, 32 and 48px
+  const shots = [];
+  for (const size of [16, 32, 48]) {
+    const page = await browser.newPage({ viewport: { width: size, height: size } });
+    await page.setContent(`<style>body{margin:0}svg{display:block;width:${size}px;height:${size}px}</style>${svg}`);
+    shots.push([size, await page.screenshot({ omitBackground: true })]);
+    await page.close();
+  }
+  const head = Buffer.alloc(6 + 16 * shots.length);
+  head.writeUInt16LE(1, 2);
+  head.writeUInt16LE(shots.length, 4);
+  let offset = head.length;
+  shots.forEach(([size, png], i) => {
+    const at = 6 + 16 * i;
+    head.writeUInt8(size, at);
+    head.writeUInt8(size, at + 1);
+    head.writeUInt16LE(1, at + 4);
+    head.writeUInt16LE(32, at + 6);
+    head.writeUInt32LE(png.length, at + 8);
+    head.writeUInt32LE(offset, at + 12);
+    offset += png.length;
+  });
+  fs.writeFileSync(path.join(__dirname, '..', 'favicon.ico'), Buffer.concat([head, ...shots.map(s => s[1])]));
+  console.log('favicon.ico');
   await browser.close();
 })();
