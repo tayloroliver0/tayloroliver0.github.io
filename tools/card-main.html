@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Main page card, 1200x630</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  .name{font-size:30px;font-weight:700}
+  .mid{max-width:62%}
+  h1{width:744px;font-size:64px;line-height:1.15}
+  .sub{width:660px;margin-top:20px;font-size:26px}
+  .graphic{position:absolute;right:var(--pad);top:196px;width:300px}
+</style>
+</head>
+<body>
+  <div class="top"><img src="../assets/favicon.svg" alt=""><span class="name">Oliver Taylor</span></div>
+  <div class="mid">
+    <h1>I build AI systems that fix messy business operations.</h1>
+    <p class="sub">Intake, routing, and the handoffs between them.</p>
+  </div>
+  <div class="chips"><span>KITE lead intake</span><span>Hightower Castle</span><span>Amazon operations</span></div>
+
+  <!-- Scattered dots, arrow, then an ordered row -->
+  <svg class="graphic" viewBox="0 0 300 130" fill="#B4492C" stroke="none">
+    <g opacity=".35"><circle cx="14" cy="34" r="10"/><circle cx="56" cy="14" r="10"/><circle cx="34" cy="80" r="10"/><circle cx="76" cy="112" r="10"/></g>
+    <path d="M104 65h44m-10-9 10 9-10 9" fill="none" stroke="#B4492C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M182 65h106" stroke="#B4492C" stroke-width="3"/>
+    <circle cx="182" cy="65" r="12"/><circle cx="235" cy="65" r="12"/><circle cx="288" cy="65" r="12"/>
+  </svg>
+</body>
+</html>

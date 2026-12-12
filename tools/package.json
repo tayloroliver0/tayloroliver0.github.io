@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-tools",
+  "private": true,
+  "description": "Renders the share cards and icons, and writes the head tags. Not part of the live site.",
+  "scripts": {
+    "cards": "node render.js",
+    "head": "node build-head.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.50.0"
+  }
+}

@@ -1,0 +1,15 @@
+/* Shared by both share cards. Change a value here, then run: npm run cards */
+@font-face{font-family:"Fraunces";src:url("../assets/fonts/fraunces.woff2") format("woff2");font-weight:100 900}
+@font-face{font-family:"Inter";src:url("../assets/fonts/inter.woff2") format("woff2");font-weight:100 900}
+:root{
+  --page:#F6F1E9;--text:#1E1B18;--text-2:#5F574E;--accent:#B4492C;
+  --card:#FFFFFF;--border:#E3DACB;--alt:#EFE8DB;--pad:66px;
+}
+*{box-sizing:border-box;margin:0}
+body{position:relative;width:1200px;height:630px;padding:var(--pad);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;background:var(--page);color:var(--text);font-family:"Inter",sans-serif}
+.top{display:flex;align-items:center;gap:18px}
+.top img{width:56px;height:56px;display:block}
+h1{font-family:"Fraunces",serif;font-weight:560;letter-spacing:-.015em}
+.sub{color:var(--text-2);line-height:1.45}
+.chips{display:flex;gap:14px}
+.chips span{padding:13px 22px;border:1px solid var(--border);border-radius:8px;background:var(--card);font-size:25px;font-weight:600;line-height:1.2;white-space:nowrap}

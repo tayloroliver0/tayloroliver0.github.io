@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oliver Taylor | AI workflow and systems builder</title>
+<meta name="description" content="Oliver Taylor builds AI workflow systems for messy business operations. KITE, Hightower Castle, leadeval and more.">
+<!-- HEAD TAGS START: written by tools/build-head.js. Set DOMAIN there, not here. -->
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Oliver Taylor, AI workflow and systems builder">
+<meta property="og:description" content="I build AI systems that fix messy business operations. KITE, Hightower Castle, and more.">
+<meta property="og:image" content="https://tayloroliver0.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Oliver Taylor. I build AI systems that fix messy business operations.">
+<meta property="og:url" content="https://tayloroliver0.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<!-- HEAD TAGS END -->
+<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  // Light is the default. Add ?theme=dark to the address for the dark theme.
+  if (new URLSearchParams(location.search).get('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top">Oliver Taylor</a>
+  <nav>
+    <a href="#kite">KITE</a>
+    <a href="#hightower">Hightower</a>
+    <a href="#about">About</a>
+  </nav>
+  <a class="btn primary nav-cta" href="#contact">Contact</a>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+      <p class="eyebrow">AI workflow and systems builder</p>
+      <h1>I turn messy business operations into <mark>systems that run.</mark></h1>
+      <p class="lede">I build the intake, routing and automation behind small teams that are drowning in inbound work. I start by learning how the work really moves, then I wire it up and stay until people use it.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://kitehq.app/interactive-demo?tour=spotlight" target="_blank" rel="noopener">See the demo</a>
+        <a class="btn" href="#contact">Contact</a>
+      </div>
+      <p class="quiet-links"><a href="#hightower">Read the client case study</a> <a href="assets/Oliver_Taylor_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></p>
+      </div>
+
+      <!-- Signature interaction: drag from messy to running (see main.js). Sample data. -->
+      <div class="desk" id="desk">
+        <p class="desk-status" id="desk-status">5 sample inquiries, 5 with an owner</p>
+        <ul class="desk-rows" aria-label="Sample inquiries">
+          <li style="--x:-9%;--y:118%;--r:-7deg"><span class="src">WhatsApp</span><span class="msg">hi is june 14 free?? 150 ppl</span><span class="tri">Sales Ready</span><span class="own">Sam T.</span></li>
+          <li style="--x:13%;--y:-70%;--r:5deg"><span class="src">Email</span><span class="msg">Re: Re: Fwd: pricing</span><span class="tri">Needs Info</span><span class="own">Alex R.</span></li>
+          <li style="--x:-4%;--y:92%;--r:9deg"><span class="src">Form</span><span class="msg">Team offsite, 40 people</span><span class="tri">Sales Ready</span><span class="own">Jordan M.</span></li>
+          <li style="--x:10%;--y:-190%;--r:-5deg"><span class="src">Sheet</span><span class="msg">row 212, call back?</span><span class="tri">Nurture</span><span class="own">Sam T.</span></li>
+          <li style="--x:-12%;--y:-128%;--r:4deg"><span class="src">Webhook</span><span class="msg">New inquiry, no phone</span><span class="tri">Needs Info</span><span class="own">Alex R.</span></li>
+        </ul>
+        <label class="desk-slider"><span>Messy</span><input type="range" id="desk-range" min="0" max="100" value="100" aria-label="Drag from messy to running"><span>Running</span></label>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><span class="num">~60%</span><span class="label">of a wedding venue's inbound inquiries handled by an AI assistant</span></div>
+        <div class="stat"><span class="num">3 to 5 hrs</span><span class="label">saved every week in the venue's early low-season pilot</span></div>
+        <div class="stat"><span class="num">40 to 80%</span><span class="label">less manual workload across Leap AI client systems</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KITE -->
+  <section class="block alt reveal" id="kite">
+    <div class="block-head">
+      <p class="eyebrow">Product · April 2026 · Founder and product builder</p>
+      <h2>KITE: an accountability layer for inbound operations</h2>
+    </div>
+    <p class="lead">KITE is an intake operations platform for service businesses. The idea is simple: <mark>a system of action, not a system of insight.</mark></p>
+    <p class="role">My role: Founder and product builder.</p>
+
+    <!-- Each step highlights the matching columns in the screenshot (see main.js) -->
+    <div class="pipeline" id="pipeline" role="group" aria-label="How a lead moves through KITE">
+      <div class="pipe-head"><span class="pipe-title">Watch a lead move through</span><button class="btn replay" id="replay" type="button">Replay</button></div>
+      <div class="stages">
+        <button class="stage" type="button" data-step="0" aria-pressed="false"><b>Inbound</b><span>Email, WhatsApp, form, sheet or webhook</span></button>
+        <button class="stage" type="button" data-step="1" aria-pressed="false"><b>Scored</b><span>Rules plus AI decide how ready it is</span></button>
+        <button class="stage" type="button" data-step="2" aria-pressed="false"><b>Routed</b><span>An owner, a next action and a due date</span></button>
+        <button class="stage" type="button" data-step="3" aria-pressed="false"><b>Tracked</b><span>SLA clock runs and every change is logged</span></button>
+      </div>
+      <!-- MEDIA SLOT: KITE screenshot (demo data) -->
+      <figure class="media-slot" data-slot="kite-media">
+        <div class="shot" id="shot"><img src="assets/kite-media.webp" width="2200" height="1293" loading="lazy" alt="KITE inbox in demo mode: a table of sample leads showing source, score, qualification, readiness, status, owner, SLA and next action"><i class="spot" id="spot" aria-hidden="true"></i></div>
+      </figure>
+    </div>
+
+    <div class="cta-row">
+          <a class="btn primary" href="https://kitehq.app/interactive-demo?tour=spotlight" target="_blank" rel="noopener">Open the guided demo</a>
+          <a class="btn" href="https://github.com/tayloroliver0/kite-case-study" target="_blank" rel="noopener">Read the full write-up</a>
+        </div>
+    <p class="url">kitehq.app/interactive-demo?tour=spotlight</p>
+
+    <div class="more">
+      <details>
+        <summary>The problem</summary>
+        <div class="more-body"><p>Inbound demand rarely fails because leads are invisible. It fails because execution is messy: no consistent owner, no SLA discipline, incomplete qualification and no reliable follow-up. Shared sheets show records, not accountability, and a heavy CRM often gets resisted or half adopted.</p></div>
+      </details>
+      <details open>
+        <summary>What I built</summary>
+        <div class="more-body">
+          <p>It sits on top of the tools teams already use (email, WhatsApp, Google Sheets, forms, webhooks) and turns scattered inbound leads into a managed workflow with triage, ownership, SLA discipline, next actions, an audit trail and analytics.</p>
+          <ul class="ticks">
+          <li>Multi-tenant workspaces with row-level security on Postgres</li>
+          <li>Hybrid scoring: deterministic rules plus an AI adjustment, with triage (Sales Ready, Nurture, Low Fit, Unscored) and readiness (Ready or Needs Info)</li>
+          <li>Missing-info detection with clarifying questions and a re-score loop</li>
+          <li>Owner, next action, due date and an SLA clock on every lead, with each state change written to an activity timeline</li>
+          <li>Webhook ingest with secret rotation, CSV import and export, and Google Sheets OAuth</li>
+          <li>Scheduled SLA scans that write notifications and events, plus analytics on first-touch time, SLA performance, sources and workload</li>
+        </ul>
+        </div>
+      </details>
+      <details>
+        <summary>How it fits together</summary>
+        <div class="more-body">
+          <div class="arch">
+      <div class="arch-card"><span>Frontend</span><b>Lovable, React and TypeScript</b></div>
+      <div class="arch-card"><span>Backend</span><b>Supabase: Postgres with RLS</b></div>
+      <div class="arch-card"><span>Automation</span><b>Make and webhooks</b></div>
+      <div class="arch-card"><span>AI layer</span><b>ChatGPT API scoring, strict JSON output</b></div>
+    </div>
+          <p>The AI is a narrow module on purpose. Workflow state lives in the app and the database, not inside the AI toolchain. Vague leads are handled openly, with missing-info flags and a re-score loop, instead of pretending they can be scored perfectly.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="evaluation">
+      <h3>Evaluation</h3>
+      <div class="eval-card">
+        <p class="eyebrow">Open source · December 2026</p>
+        <h4>leadeval: test a lead router against labeled leads</h4>
+        <p>A small Python tool that scores any lead router against labeled leads. It reports a confusion matrix, cost-weighted error and a named error taxonomy, and includes rules, LLM and hybrid scorers, unit tests and CI.</p>
+        <p class="eval-link"><a class="btn" href="https://github.com/tayloroliver0/leadeval" target="_blank" rel="noopener">View on GitHub</a> <span class="url">github.com/tayloroliver0/leadeval</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHTOWER -->
+  <section class="block reveal" id="hightower">
+    <div class="block-head">
+      <p class="eyebrow">Client case study · Leap AI · 3 weeks</p>
+      <h2>Hightower Castle: AI booking and automation for a wedding venue</h2>
+    </div>
+    <p class="lead">Hightower Castle is a top wedding venue. Working through Leap AI, I rebuilt its website and automated the inquiry and booking workflow behind it, so guests get instant replies, every inquiry lands in a structured CRM, and the experience matches the venue.</p>
+    <p class="role">My role: I designed and built the whole system myself, from the guest-inquiry assistant to the CRM and follow-up.</p>
+
+    <h3>Before and after</h3>
+    <!-- MEDIA SLOTS: before and after videos, side by side in the same size frame -->
+    <div class="ba">
+      <div class="ba-col before">
+        <figure class="media-slot" data-slot="hightower-before"><figcaption>Before</figcaption><video src="assets/hightower-before.mp4" poster="assets/hightower-before-poster.jpg" width="1600" height="1228" aria-label="Before: scrolling through the old Hightower Castle website" controls muted playsinline preload="metadata"></video></figure>
+        <ul class="ba-list">
+        <li class="no">Outdated website that didn't match the venue</li>
+        <li class="no">Inquiries handled by hand</li>
+        <li class="no">No CRM</li>
+        <li class="no">Inconsistent response times</li>
+        <li class="no">Conversations scattered across WhatsApp, email and Instagram</li>
+      </ul>
+      </div>
+      <div class="ba-col after">
+        <figure class="media-slot" data-slot="hightower-after"><figcaption>After</figcaption><video src="assets/hightower-after.mp4" poster="assets/hightower-after-poster.jpg" width="1920" height="1174" aria-label="After: walkthrough of the new Hightower Castle website, including the AI assistant, gallery and photoshoot booking page" controls muted playsinline preload="metadata"></video></figure>
+        <ul class="ba-list">
+        <li class="yes">Modern website built for the venue</li>
+        <li class="yes">Multi-step inquiry flows that capture what the team needs</li>
+        <li class="yes">AI assistant answering questions and guiding bookings, 24/7</li>
+        <li class="yes">Calendar availability connected</li>
+        <li class="yes">CRM with automated follow-ups, and far less manual admin</li>
+      </ul>
+      </div>
+    </div>
+
+    <h3>Results from the early pilot (low season)</h3>
+    <div class="results">
+      <div class="res"><b>0</b><span>missed inquiries</span></div>
+      <div class="res"><b>24/7</b><span>instant responses</span></div>
+      <div class="res"><b>100%</b><span>of inquiries in an organized CRM pipeline</span></div>
+    </div>
+    <p class="narrow small">These are early results from the low season. As peak season arrives, the gains should compound.</p>
+
+    <blockquote>
+      <p>Leap AI transformed the way our venue handles inquiries and bookings. Our entire system is now modern, automated, and beautifully organized. We no longer miss messages, our response times are instant, and <mark>our team saves hours every week</mark>. The new website reflects our venue's quality and has made our operations far more professional.</p>
+      <cite>Owner, Hightower Castle</cite>
+    </blockquote>
+
+    <div class="more">
+      <details>
+        <summary>The challenge</summary>
+        <div class="more-body"><p>The venue had slow response times, missed inquiries, no CRM structure and a heavy manual workload. The old site didn't reflect the quality of the venue and gave no automation to cope with peak season.</p></div>
+      </details>
+      <details>
+        <summary>How I worked</summary>
+        <div class="more-body">
+          <p>I led discovery with the team, scoped the MVP, validated it with users and iterated on it.</p>
+          <dl class="meta">
+      <div><dt>Client</dt><dd>Hightower Castle</dd></div>
+      <div><dt>Industry</dt><dd>Hospitality and weddings</dd></div>
+      <div><dt>Timeline</dt><dd>3 weeks</dd></div>
+      <div><dt>Scope</dt><dd>Website rebuild, AI automation, CRM integration</dd></div>
+      <div><dt>Channels</dt><dd>Website, CRM, calendar, email, WhatsApp</dd></div>
+    </dl>
+        </div>
+      </details>
+      <details>
+        <summary>What I built</summary>
+        <div class="more-body">
+          <ul class="ticks">
+          <li>A rebuilt website with a modern UI and structured pricing, FAQ and services pages</li>
+          <li>An AI assistant for FAQs and booking guidance</li>
+          <li>Smart multi-step inquiry forms, with the event form connected to the CRM</li>
+          <li>An automated photoshoot booking flow with live calendar availability</li>
+          <li>Email and WhatsApp confirmations, plus internal notifications for the sales team</li>
+          <li>A CRM with pipeline stages for every inquiry type, and an automated follow-up system</li>
+          <li>A reporting dashboard for inquiries and conversions</li>
+        </ul>
+          <p class="url">Tools: Lovable, Zapier, Notion, ChatGPT API, Google Workspace, Make</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- AMAZON -->
+  <section class="block alt slim reveal" id="amazon">
+    <div class="strip">
+      <div class="strip-main">
+        <p class="eyebrow">Operations · May to Aug 2024 · Area Manager Intern, Austin</p>
+        <h2>Amazon: rebuilding the Undeliverables process</h2>
+      </div>
+      <div class="strip-nums">
+        <div><b>~50%</b><span>Productivity rose month over month</span></div>
+        <div><b>2.35x</b><span>Tool processing volume went up</span></div>
+        <div><b>2.7x</b><span>Costs dropped</span></div>
+      </div>
+      <div class="more">
+        <details>
+        <summary>How I did it</summary>
+        <div class="more-body"><p>Package returns were slow and expensive. I reworked the Undeliverables workflow, the floor layout and the SOPs, and put the right tools in place. Productivity rose about 50% month over month, tool processing volume went up 2.35x, and costs dropped 2.7x. I also learned to turn a business problem into a clear proposal for engineering, design and operations.</p></div>
+      </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="block reveal" id="about">
+    <div class="block-head">
+      <p class="eyebrow">Background</p>
+      <h2>About me</h2>
+    </div>
+    <p class="lead">I'm an AI workflow and integration builder. I work with client teams from discovery and user research through delivery and iteration, and I'd rather ship a small working version than talk about a big plan. I'm a US and UK citizen, comfortable with client travel.</p>
+    <p class="toolkit"><b>Toolkit:</b> Python, Postgres and Supabase, APIs, Webhooks, Claude Code, ChatGPT API, Make, Zapier</p>
+    <div class="about-grid">
+    <div class="facts">
+      <div><h3>Education</h3>
+        <p class="edu"><b>The University of Texas at Austin</b><br>B.S. in Communication and Leadership<br>GPA 3.97, High Honors<br>H-E-B and Almetris M. Duren Presidential scholarships</p>
+        <p class="edu"><b>University of Pennsylvania</b><br>Master of Applied Science in Computer Science (online)<br>2027 – Present</p>
+      </div>
+      <div><h3>Languages</h3><p>English (native), Arabic (conversational, Lebanese dialect), Spanish (intermediate).</p></div>
+      <div><h3>Music</h3><p>I study flamenco guitar, along with music theory and improvisation. It's where I practice discipline and patience.</p></div>
+      <div><h3>Travel</h3><p>I've been to 40 countries. Seeing how different places run has shaped how I look at systems and problems.</p></div>
+    </div>
+    <a class="resume-card" id="resume-open" href="assets/Oliver_Taylor_Resume.pdf" target="_blank" rel="noopener">
+      <img src="assets/resume-preview.webp" width="1390" height="1800" loading="lazy" alt="First page of Oliver Taylor's resume">
+      <span class="btn primary">Preview my resume</span>
+    </a>
+    </div>
+    <!-- MEDIA SLOT (optional): a personal photo -->
+  </section>
+
+  <!-- CONTACT -->
+  <section class="block reveal contact" id="contact">
+    <div class="block-head">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's build something that simplifies work</h2>
+    </div>
+    <div class="mail">
+      <a class="mail-link" href="mailto:tayloroliver0@outlook.com">tayloroliver0@outlook.com</a>
+      <button class="btn" id="copy-mail" type="button" data-mail="tayloroliver0@outlook.com" aria-live="polite">Copy email</button>
+    </div>
+    <ul class="links">
+      <li><a href="https://www.linkedin.com/in/oliver-taylor0" target="_blank" rel="noopener">linkedin.com/in/oliver-taylor0</a></li>
+      <li><a href="https://github.com/tayloroliver0" target="_blank" rel="noopener">github.com/tayloroliver0</a></li>
+      <li><a href="assets/Oliver_Taylor_Resume.pdf" target="_blank" rel="noopener">Download my resume (PDF)</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer><p>Oliver Taylor</p></footer>
+
+<dialog id="resume-dialog" aria-label="Resume preview">
+  <div class="dialog-bar">
+    <a class="btn primary" href="assets/Oliver_Taylor_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+    <button class="btn" id="resume-close" type="button">Close</button>
+  </div>
+  <img src="assets/resume-preview.webp" width="1390" height="1800" loading="lazy" alt="Oliver Taylor's resume. Open the PDF for selectable text.">
+</dialog>
+
+<script src="main.js"></script>
+</body>
+</html>

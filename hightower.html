@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Hightower Castle case study | Oliver Taylor</title>
+<meta name="description" content="Working through Leap AI, I rebuilt Hightower Castle's website and automated the inquiry and booking workflow behind it.">
+<meta name="author" content="Oliver Taylor">
+
+<!-- HEAD TAGS START: written by tools/build-head.js. Set DOMAIN there, not here. -->
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hightower Castle: an AI inquiry assistant and CRM">
+<meta property="og:description" content="An AI inquiry assistant and CRM that answers guests around the clock.">
+<meta property="og:image" content="https://tayloroliver0.github.io/assets/hightower-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Case study: Hightower Castle. An AI inquiry assistant and CRM that answers guests around the clock.">
+<meta property="og:url" content="https://tayloroliver0.github.io/hightower.html">
+<meta name="twitter:card" content="summary_large_image">
+<!-- HEAD TAGS END -->
+<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  // Light is the default. Add ?theme=dark to the address for the dark theme.
+  if (new URLSearchParams(location.search).get('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="cs">
+
+<header class="nav cs-bar">
+  <a class="brand" href="index.html">Oliver Taylor</a>
+  <a class="btn primary nav-cta" href="https://kitehq.app/interactive-demo?tour=spotlight" target="_blank" rel="noopener">Live KITE demo</a>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="block cs-hero">
+    <p class="eyebrow">Client case study · Leap AI · 3 weeks</p>
+    <h1>Hightower Castle: AI booking and automation for a wedding venue</h1>
+    <p class="lead">Hightower Castle is a top wedding venue. Working through Leap AI, I rebuilt its website and automated the inquiry and booking workflow behind it, so guests get instant replies, every inquiry lands in a structured CRM, and the experience matches the venue.</p>
+    <dl class="meta cs-meta">
+      <div><dt>Client</dt><dd>Hightower Castle</dd></div>
+      <div><dt>Industry</dt><dd>Hospitality and weddings</dd></div>
+      <div><dt>Timeline</dt><dd>3 weeks</dd></div>
+      <div><dt>Scope</dt><dd>Website rebuild, AI automation, CRM integration</dd></div>
+      <div><dt>Channels</dt><dd>Website, CRM, calendar, email, WhatsApp</dd></div>
+    </dl>
+  </section>
+
+  <!-- BEFORE / AFTER TOGGLE -->
+  <section class="block alt reveal" id="before-after">
+    <h2>Before and after</h2>
+    <div class="cs-toggle" role="tablist" aria-label="Before or after">
+      <button type="button" role="tab" id="cs-tab-before" aria-controls="cs-before" aria-selected="true">Before</button>
+      <button type="button" role="tab" id="cs-tab-after" aria-controls="cs-after" aria-selected="false" tabindex="-1">After</button>
+    </div>
+    <div class="cs-stack cs-panel">
+      <ul class="ba-list on" id="cs-before" role="tabpanel" aria-labelledby="cs-tab-before">
+        <li class="no">Outdated website that didn't match the venue</li>
+        <li class="no">Inquiries handled by hand</li>
+        <li class="no">No CRM</li>
+        <li class="no">Inconsistent response times</li>
+        <li class="no">Conversations scattered across WhatsApp, email and Instagram</li>
+      </ul>
+      <ul class="ba-list" id="cs-after" role="tabpanel" aria-labelledby="cs-tab-after">
+        <li class="yes">Modern website built for the venue</li>
+        <li class="yes">Multi-step inquiry flows that capture what the team needs</li>
+        <li class="yes">AI assistant answering questions and guiding bookings, 24/7</li>
+        <li class="yes">Calendar availability connected</li>
+        <li class="yes">CRM with automated follow-ups, and far less manual admin</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STEPPER: advances every 3.5 seconds until the visitor clicks (see main.js) -->
+  <section class="block reveal" id="follow">
+    <h2 id="follow-title">Follow one inquiry</h2>
+    <div class="cs-stepper" id="cs-stepper">
+      <div class="cs-line" aria-hidden="true"><i></i></div>
+      <div class="cs-steps" role="tablist" aria-labelledby="follow-title">
+        <button type="button" role="tab" id="cs-s1" aria-controls="cs-p1" aria-selected="true"><span>1</span>A guest reaches out</button>
+        <button type="button" role="tab" id="cs-s2" aria-controls="cs-p2" aria-selected="false" tabindex="-1"><span>2</span>The AI assistant answers</button>
+        <button type="button" role="tab" id="cs-s3" aria-controls="cs-p3" aria-selected="false" tabindex="-1"><span>3</span>A smart form captures the rest</button>
+        <button type="button" role="tab" id="cs-s4" aria-controls="cs-p4" aria-selected="false" tabindex="-1"><span>4</span>The CRM sorts it</button>
+        <button type="button" role="tab" id="cs-s5" aria-controls="cs-p5" aria-selected="false" tabindex="-1"><span>5</span>Confirmation and follow-up</button>
+        <button type="button" role="tab" id="cs-s6" aria-controls="cs-p6" aria-selected="false" tabindex="-1"><span>6</span>The owner sees the picture</button>
+      </div>
+      <div class="cs-stack cs-panel">
+        <div class="on" id="cs-p1" role="tabpanel" aria-labelledby="cs-s1"><h3>A guest reaches out</h3><p>Through the website, WhatsApp or Instagram, and lands on a site built to answer first.</p></div>
+        <div id="cs-p2" role="tabpanel" aria-labelledby="cs-s2"><h3>The AI assistant answers</h3><p>FAQs and booking guidance, instantly, 24/7.</p></div>
+        <div id="cs-p3" role="tabpanel" aria-labelledby="cs-s3"><h3>A smart form captures the rest</h3><p>Multi-step inquiry forms, with the event inquiry form connected to the CRM, and the photoshoot booking flow checking live calendar availability.</p></div>
+        <div id="cs-p4" role="tabpanel" aria-labelledby="cs-s4"><h3>The CRM sorts it</h3><p>A pipeline stage for every inquiry type, with internal notifications for the sales team.</p></div>
+        <div id="cs-p5" role="tabpanel" aria-labelledby="cs-s5"><h3>Confirmation and follow-up</h3><p>Automated email and WhatsApp confirmations and an automated follow-up system.</p></div>
+        <div id="cs-p6" role="tabpanel" aria-labelledby="cs-s6"><h3>The owner sees the picture</h3><p>A reporting dashboard for inquiries and conversions.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHALLENGE, ROLE, BUILD -->
+  <section class="block alt reveal" id="work">
+    <div class="cs-cols">
+      <div>
+        <h2>The challenge</h2>
+        <p>The venue had slow response times, missed inquiries, no CRM structure and a heavy manual workload. The old site didn't reflect the quality of the venue and gave no automation to cope with peak season.</p>
+      </div>
+      <div>
+        <h2>My role</h2>
+        <p class="role">I designed and built the whole system myself, from the guest-inquiry assistant to the CRM and follow-up.</p>
+        <p>I led discovery with the team, scoped the MVP, validated it with users and iterated on it.</p>
+      </div>
+    </div>
+    <h2 class="cs-gap">What I built</h2>
+    <ul class="ticks cs-built">
+      <li>A rebuilt website with a modern UI and structured pricing, FAQ and services pages</li>
+      <li>An AI assistant for FAQs and booking guidance</li>
+      <li>Smart multi-step inquiry forms, with the event form connected to the CRM</li>
+      <li>An automated photoshoot booking flow with live calendar availability</li>
+      <li>Email and WhatsApp confirmations, plus internal notifications for the sales team</li>
+      <li>A CRM with pipeline stages for every inquiry type, and an automated follow-up system</li>
+      <li>A reporting dashboard for inquiries and conversions</li>
+    </ul>
+  </section>
+
+  <!-- RESULTS, QUOTE, TOOLS, MEDIA -->
+  <section class="block reveal" id="results">
+    <h2>Results from the early pilot (low season)</h2>
+    <div class="results">
+      <div class="res"><b>0</b><span>missed inquiries</span></div>
+      <div class="res"><b>24/7</b><span>instant responses</span></div>
+      <div class="res"><b>100%</b><span>of inquiries in an organized CRM pipeline</span></div>
+    </div>
+    <p class="narrow small">These are early results from the low season. As peak season arrives, the gains should compound.</p>
+
+    <blockquote>
+      <p>Leap AI transformed the way our venue handles inquiries and bookings. Our entire system is now modern, automated, and beautifully organized. We no longer miss messages, our response times are instant, and <mark>our team saves hours every week</mark>. The new website reflects our venue's quality and has made our operations far more professional.</p>
+      <cite>Owner, Hightower Castle</cite>
+    </blockquote>
+
+    <p class="url cs-tools">Tools: Lovable, Zapier, Notion, ChatGPT API, Google Workspace, Make</p>
+
+    <!-- MEDIA SLOTS: before screenshot, after screenshot, walkthrough video -->
+    <div class="cs-media">
+      <figure class="media-slot" data-slot="hightower-before">
+        <figcaption>Before</figcaption>
+        <img src="assets/hightower-before-poster.jpg" width="1600" height="1228" loading="lazy" decoding="async" alt="Home page of the old Hightower Castle website">
+      </figure>
+      <figure class="media-slot" data-slot="hightower-after">
+        <figcaption>After</figcaption>
+        <img src="assets/hightower-after-poster.jpg" width="1920" height="1174" loading="lazy" decoding="async" alt="Home page of the new Hightower Castle website, with buttons to send an inquiry or chat with the AI planner">
+      </figure>
+      <figure class="media-slot wide" data-slot="hightower-video">
+        <figcaption>Walkthrough of the new website</figcaption>
+        <video src="assets/hightower-after.mp4" poster="assets/hightower-walkthrough-poster.jpg" width="1920" height="1174" controls muted playsinline preload="none" aria-label="Walkthrough of the new Hightower Castle website, including the AI assistant, gallery and photoshoot booking page"></video>
+      </figure>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="block reveal contact cs-close" id="contact">
+    <h2>Let's build something that simplifies work</h2>
+    <div class="cta-row">
+      <a class="btn primary" href="https://kitehq.app/interactive-demo?tour=spotlight" target="_blank" rel="noopener">Live KITE demo</a>
+      <a class="btn" href="assets/Oliver_Taylor_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+    </div>
+    <ul class="links">
+      <li><a href="mailto:tayloroliver0@outlook.com">tayloroliver0@outlook.com</a></li>
+      <li><a href="https://www.linkedin.com/in/oliver-taylor0" target="_blank" rel="noopener">linkedin.com/in/oliver-taylor0</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer><p>Oliver Taylor</p></footer>
+
+<script src="main.js"></script>
+</body>
+</html>

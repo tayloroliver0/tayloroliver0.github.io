@@ -1,0 +1,10 @@
+# Backups and local-only folders
+backup-*/
+assets-original/
+
+# System files, packages, secrets and logs
+.DS_Store
+node_modules/
+.env
+.env.*
+*.log

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hightower card, 1200x630</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  .label{color:var(--accent);font-size:25px;font-weight:600;letter-spacing:.04em}
+  .mid{max-width:56%}
+  h1{font-size:80px;line-height:1.08;white-space:nowrap}
+  .sub{width:600px;margin-top:22px;font-size:28px}
+  .window{position:absolute;right:var(--pad);top:122px;width:350px;border:1px solid var(--border);border-radius:10px;background:var(--card);overflow:hidden}
+  .bar{display:flex;gap:9px;padding:15px 18px;border-bottom:1px solid var(--border)}
+  .bar i{width:11px;height:11px;border-radius:50%;background:#C9C4BC}
+  .chat{display:flex;flex-direction:column;gap:15px;padding:24px 20px 26px}
+  .chat i{height:34px;border-radius:9px;background:var(--alt)}
+  .chat i:nth-child(even){align-self:flex-end;background:var(--accent)}
+</style>
+</head>
+<body>
+  <div class="top"><img src="../assets/favicon.svg" alt=""><span class="label">Case study</span></div>
+  <div class="mid">
+    <h1>Hightower Castle</h1>
+    <p class="sub">An AI inquiry assistant and CRM that answers guests around the clock.</p>
+  </div>
+  <div class="chips"><span>0 missed inquiries</span><span>24/7</span><span>100% organized CRM</span></div>
+
+  <!-- Chat window with skeleton messages, no readable text -->
+  <div class="window" aria-hidden="true">
+    <div class="bar"><i></i><i></i><i></i></div>
+    <div class="chat"><i style="width:62%"></i><i style="width:74%"></i><i style="width:46%"></i><i style="width:58%"></i><i style="width:68%"></i><i style="width:40%"></i></div>
+  </div>
+</body>
+</html>
