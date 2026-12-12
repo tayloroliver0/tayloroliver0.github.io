@@ -40,11 +40,12 @@
 
   <!-- HERO -->
   <section class="block cs-hero">
-    <p class="eyebrow">Client case study · Leap AI · 3 weeks</p>
-    <h1>Hightower Castle: AI booking and automation for a wedding venue</h1>
-    <p class="lead">Hightower Castle is a top wedding venue. Working through Leap AI, I rebuilt its website and automated the inquiry and booking workflow behind it, so guests get instant replies, every inquiry lands in a structured CRM, and the experience matches the venue.</p>
-    <dl class="meta cs-meta">
-      <div><dt>Client</dt><dd>Hightower Castle</dd></div>
+    <div>
+      <p class="eyebrow">Client case study · Leap AI</p>
+      <h1>Hightower Castle <span>AI booking and automation for a wedding venue</span></h1>
+      <p class="lead">Working through Leap AI, I rebuilt the venue's website and automated its inquiry and booking workflow. Guests get instant replies, and every inquiry lands in a structured CRM.</p>
+    </div>
+    <dl class="cs-facts">
       <div><dt>Industry</dt><dd>Hospitality and weddings</dd></div>
       <div><dt>Timeline</dt><dd>3 weeks</dd></div>
       <div><dt>Scope</dt><dd>Website rebuild, AI automation, CRM integration</dd></div>
@@ -52,28 +53,30 @@
     </dl>
   </section>
 
-  <!-- BEFORE / AFTER TOGGLE -->
+  <!-- BEFORE AND AFTER: the same side by side videos and lists as index.html -->
   <section class="block alt reveal" id="before-after">
     <h2>Before and after</h2>
-    <div class="cs-toggle" role="tablist" aria-label="Before or after">
-      <button type="button" role="tab" id="cs-tab-before" aria-controls="cs-before" aria-selected="true">Before</button>
-      <button type="button" role="tab" id="cs-tab-after" aria-controls="cs-after" aria-selected="false" tabindex="-1">After</button>
-    </div>
-    <div class="cs-stack cs-panel">
-      <ul class="ba-list on" id="cs-before" role="tabpanel" aria-labelledby="cs-tab-before">
+    <div class="ba">
+      <div class="ba-col before">
+        <figure class="media-slot" data-slot="hightower-before"><figcaption>Before</figcaption><video src="assets/hightower-before.mp4" poster="assets/hightower-before-poster.jpg" width="1600" height="1228" aria-label="Before: scrolling through the old Hightower Castle website" controls muted playsinline preload="metadata"></video></figure>
+        <ul class="ba-list">
         <li class="no">Outdated website that didn't match the venue</li>
         <li class="no">Inquiries handled by hand</li>
         <li class="no">No CRM</li>
         <li class="no">Inconsistent response times</li>
         <li class="no">Conversations scattered across WhatsApp, email and Instagram</li>
       </ul>
-      <ul class="ba-list" id="cs-after" role="tabpanel" aria-labelledby="cs-tab-after">
+      </div>
+      <div class="ba-col after">
+        <figure class="media-slot" data-slot="hightower-after"><figcaption>After</figcaption><video src="assets/hightower-after.mp4" poster="assets/hightower-after-poster.jpg" width="1920" height="1174" aria-label="After: walkthrough of the new Hightower Castle website, including the AI assistant, gallery and photoshoot booking page" controls muted playsinline preload="metadata"></video></figure>
+        <ul class="ba-list">
         <li class="yes">Modern website built for the venue</li>
         <li class="yes">Multi-step inquiry flows that capture what the team needs</li>
         <li class="yes">AI assistant answering questions and guiding bookings, 24/7</li>
         <li class="yes">Calendar availability connected</li>
         <li class="yes">CRM with automated follow-ups, and far less manual admin</li>
       </ul>
+      </div>
     </div>
   </section>
 
@@ -126,7 +129,7 @@
     </ul>
   </section>
 
-  <!-- RESULTS, QUOTE, TOOLS, MEDIA -->
+  <!-- RESULTS, QUOTE, TOOLS -->
   <section class="block reveal" id="results">
     <h2>Results from the early pilot (low season)</h2>
     <div class="results">
@@ -142,22 +145,6 @@
     </blockquote>
 
     <p class="url cs-tools">Tools: Lovable, Zapier, Notion, ChatGPT API, Google Workspace, Make</p>
-
-    <!-- MEDIA SLOTS: before screenshot, after screenshot, walkthrough video -->
-    <div class="cs-media">
-      <figure class="media-slot" data-slot="hightower-before">
-        <figcaption>Before</figcaption>
-        <img src="assets/hightower-before-poster.jpg" width="1600" height="1228" loading="lazy" decoding="async" alt="Home page of the old Hightower Castle website">
-      </figure>
-      <figure class="media-slot" data-slot="hightower-after">
-        <figcaption>After</figcaption>
-        <img src="assets/hightower-after-poster.jpg" width="1920" height="1174" loading="lazy" decoding="async" alt="Home page of the new Hightower Castle website, with buttons to send an inquiry or chat with the AI planner">
-      </figure>
-      <figure class="media-slot wide" data-slot="hightower-video">
-        <figcaption>Walkthrough of the new website</figcaption>
-        <video src="assets/hightower-after.mp4" poster="assets/hightower-walkthrough-poster.jpg" width="1920" height="1174" controls muted playsinline preload="none" aria-label="Walkthrough of the new Hightower Castle website, including the AI assistant, gallery and photoshoot booking page"></video>
-      </figure>
-    </div>
   </section>
 
   <!-- CLOSING -->

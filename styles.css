@@ -281,21 +281,23 @@ footer p{margin:0}
 .cs-bar .brand{display:inline-flex;align-items:center;min-height:44px}
 .cs-bar .nav-cta{display:inline-flex;align-items:center;min-height:44px;margin-left:auto}
 .cs .cs-hero{padding-top:56px;padding-bottom:64px}
-.cs-hero h1{max-width:17em}
+.cs-hero{display:grid;grid-template-columns:1.35fr 1fr;gap:40px 64px;align-items:center}
+.cs-hero h1{font-size:clamp(2.6rem,5vw,3.8rem);margin-bottom:.4em}
+.cs-hero h1 span{display:block;margin-top:.45em;font-size:.48em;line-height:1.25;letter-spacing:-.005em}
+.cs-hero .lead{margin-bottom:0;color:var(--text-2)}
+.cs-facts{margin:0;padding:6px 24px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}
+.cs-facts div{display:grid;grid-template-columns:84px 1fr;gap:16px;padding:14px 0}
+.cs-facts div+div{border-top:1px solid var(--border)}
+.cs-facts dt{color:var(--text-2);font-size:.92rem}
+.cs-facts dd{margin:0;font-size:.98rem;font-weight:600;line-height:1.45}
 .cs h2{font-size:clamp(1.6rem,3.2vw,2.2rem)}
-.cs-meta{margin-top:36px;padding-top:22px;border-top:1px solid var(--border)}
-.cs-meta dt{color:var(--text-2)}
 
 /* Panels share one grid cell, so switching never changes the page height */
 .cs-stack{display:grid}
 .cs-stack>*{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity .25s ease}
 .cs-stack>.on{visibility:visible;opacity:1}
 .cs-panel{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 28px}
-.cs-panel .ba-list li:last-child,.cs-panel p{margin-bottom:0}
-
-.cs-toggle{display:inline-flex;gap:4px;padding:4px;margin:0 0 16px;border:1px solid var(--border);border-radius:999px;background:var(--card)}
-.cs-toggle button{min-height:44px;padding:8px 30px;border:0;border-radius:999px;background:transparent;color:var(--text-2);font:inherit;font-weight:600;cursor:pointer;transition:background .25s,color .25s}
-.cs-toggle button[aria-selected="true"]{background:var(--text);color:var(--page)}
+.cs-panel p{margin-bottom:0}
 
 .cs-line{height:4px;margin:0 0 14px;border-radius:4px;background:var(--border);overflow:hidden}
 .cs-line i{display:block;height:100%;background:var(--accent);transform:scaleX(.16667);transform-origin:left}
@@ -313,13 +315,10 @@ footer p{margin:0}
 .cs-gap{margin-top:56px}
 .cs-built{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-bottom:0}
 .cs-tools{margin-top:40px}
-.cs-media{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}
-.cs-media figcaption{padding:10px 18px;font-weight:700}
-.cs-media .media-slot img{aspect-ratio:16/10;object-fit:cover;object-position:top}
-.cs-media .wide{grid-column:1/-1}
 .cs-close .links a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
 
 @media (max-width:820px){
+  .cs-hero{grid-template-columns:1fr}
   .cs-steps{grid-template-columns:1fr 1fr}
   .cs-cols,.cs-built{grid-template-columns:1fr}
   .cs-cols{gap:40px}
@@ -327,11 +326,11 @@ footer p{margin:0}
 }
 @media (max-width:560px){
   .cs .cs-hero{padding-top:32px;padding-bottom:44px}
-  .cs-hero h1{font-size:2.1rem}
-  .cs-toggle{display:flex}
-  .cs-toggle button{flex:1}
+  .cs-hero{gap:28px}
+  .cs-hero h1{font-size:2.5rem}
+  .cs-facts{padding:2px 18px}
+  .cs-facts div{padding:12px 0}
   .cs-panel{padding:20px}
-  .cs-media{grid-template-columns:1fr}
   .cs-close .links{flex-direction:column;gap:4px}
 }
 /* ================= END HIGHTOWER CASE STUDY PAGE ================= */

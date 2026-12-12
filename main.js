@@ -111,7 +111,7 @@
 
 /* ==================================================================
    HIGHTOWER CASE STUDY PAGE (hightower.html only)
-   Does nothing on pages without .cs-toggle or #cs-stepper.
+   Does nothing on pages without #cs-stepper.
    ================================================================== */
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -138,9 +138,6 @@
     });
     return { show: show, count: btns.length };
   }
-
-  var toggle = document.querySelector('.cs-toggle');
-  if (toggle) tabs(toggle);
 
   // Follow one inquiry: moves on every 3.5 seconds while on screen, until the visitor clicks
   var stepper = document.getElementById('cs-stepper');
